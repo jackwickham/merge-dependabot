@@ -41,7 +41,7 @@
     "nock": "^15.0.7",
     "prettier": "^3.10.3",
     "ts-jest": "^29.4.15",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "typescript-compiler": "npm:typescript@^7.0.2"
   },
   "engines": {
