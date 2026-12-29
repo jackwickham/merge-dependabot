@@ -40,7 +40,7 @@
     "jest-circus": "^30.5.2",
     "nock": "^15.0.7",
     "prettier": "^3.10.3",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3",
     "typescript-compiler": "npm:typescript@^7.0.2"
   },
